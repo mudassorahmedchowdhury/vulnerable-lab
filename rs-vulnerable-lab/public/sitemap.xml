@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/admin/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/wp-admin/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/administrator/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/dev/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/staging/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/test/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/debug/</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/confidential/hr-salaries.xlsx</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/config/.env</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/source/app.js.map</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/package-lock.json</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/composer.lock</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/vendor/old-libs.html</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/wp-content/plugins/revslider/readme.txt</loc></url>
+  <url><loc>https://vulnerable-lab-xwli.vercel.app/uploads/office-photo-with-exif.jpg</loc></url>
+</urlset>

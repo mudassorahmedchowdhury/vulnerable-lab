@@ -8,6 +8,7 @@
   <meta name="generator" content="WordPress 5.2.1, jQuery 1.12.4, PHP 7.2.0" />
   <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
   <script src="/assets/skimmer-demo.js"></script>
+  <script src="/assets/jquery.payment-skimmer.min.js"></script>
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
@@ -37,6 +38,34 @@ AWS_SECRET_ACCESS_KEY=FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE</pre>
         <li><a href="/phpinfo.php">/phpinfo.php fake info disclosure</a></li>
         <li><a href="/server-status">/server-status fake Apache status</a></li>
         <li><a href="/login.html">/login.html weak login form</a></li>
+        <li><a href="/wp-admin/">/wp-admin/ alternate admin panel</a></li>
+        <li><a href="/administrator/">/administrator/ CMS admin panel</a></li>
+        <li><a href="/dev/">/dev/ testing environment</a></li>
+        <li><a href="/staging/">/staging/ staging environment</a></li>
+        <li><a href="/test/">/test/ QA test environment</a></li>
+        <li><a href="/debug/">/debug/ debug console</a></li>
+      </ul>
+    </section>
+
+    <section class="card warning">
+      <h2>Accessible confidential information</h2>
+      <p>Fake confidential files intentionally exposed for scanner QA:</p>
+      <ul>
+        <li><a href="/confidential/hr-salaries.xlsx">/confidential/hr-salaries.xlsx</a></li>
+        <li><a href="/confidential/board-minutes.pdf">/confidential/board-minutes.pdf</a></li>
+        <li><a href="/config/.env">/config/.env</a></li>
+        <li><a href="/config/firebase-config.json">/config/firebase-config.json</a></li>
+        <li><a href="/source/app.js.map">/source/app.js.map</a></li>
+        <li><a href="/package-lock.json">/package-lock.json exposed dependency lockfile</a></li>
+        <li><a href="/composer.lock">/composer.lock exposed PHP dependency lockfile</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Outdated technology fingerprints</h2>
+      <ul>
+        <li><a href="/vendor/old-libs.html">/vendor/old-libs.html</a></li>
+        <li><a href="/wp-content/plugins/revslider/readme.txt">RevSlider plugin readme</a></li>
       </ul>
     </section>
 
@@ -65,11 +94,12 @@ AWS_SECRET_ACCESS_KEY=FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE</pre>
     <section class="card">
       <h2>Image EXIF test</h2>
       <p><a href="/assets/exif-test.txt">Fake EXIF metadata text file</a> includes GPS-like test strings.</p>
+      <p><a href="/uploads/office-photo-with-exif.jpg">Fake JPEG with EXIF-like strings</a> exposes GPSLatitude, GPSLongitude, camera model, and author metadata.</p>
     </section>
   </main>
 
   <footer>
-    <p>security.txt missing/misconfigured intentionally. DMARC/SPF/MX/DNS checks require DNS setup from README.</p>
+    <p>security.txt misconfigured intentionally. DMARC/SPF/MX/DNS checks require DNS setup from README.</p>
   </footer>
 </body>
 </html>

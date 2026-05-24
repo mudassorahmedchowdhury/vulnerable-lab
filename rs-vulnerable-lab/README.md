@@ -18,10 +18,14 @@ GitHub Pages will serve only the `public/` static files. API routes and custom h
 ## What this lab covers
 
 - `attack_surface`: exposed `/admin`, `/backup`, `/.git/config`, `/server-status`, `/phpinfo.php`
+- `sensitive_panels_discovery`: `/admin`, `/wp-admin`, `/administrator`, `/debug`, `/login.html`
+- `testing_environment`: `/dev`, `/staging`, `/test`, plus fake debug and staging exports
 - `haveibeenpwned`: fake leaked emails and passwords on homepage
 - `subdomains`: visible fake subdomain strings such as `staging-api.demo-corp.test`
 - `code_review`: fake API keys, old libraries, exposed config, old tech versions
+- `code_review`: exposed `/source/app.js.map`, `/package-lock.json`, `/composer.lock`
 - `web_exposure`: backup/config/customer export exposure
+- `data_leakage`: fake confidential files under `/confidential`, `/config/.env`, `/source/app.js.map`
 - `safe_search`: public leak/fraud/ransomware keywords for indexing tests
 - `net_intel`: partner, vendor, CDN, onion-like, IP/recon-like text indicators
 - `userlook`: fake emails and usernames
@@ -35,8 +39,10 @@ GitHub Pages will serve only the `public/` static files. API routes and custom h
 - `darkisw`, `lockbitdb`, `ransomware`: harmless keywords only
 - `fraud_detection`: typo domains and fake fraud campaign text
 - `built_technology_scanner`: jQuery 1.12.4, WordPress/PHP/Apache version hints
+- `built_technology_scanner`: old library files under `/vendor`, fake RevSlider plugin readme, exposed lockfiles
 - `service_domain`, `partner_recon`: partner/vendor domain text
 - `image_exif_scan`: `public/assets/exif-test.txt`
+- `image_exif_scan`: `public/uploads/office-photo-with-exif.jpg` contains EXIF-like GPS and camera strings
 - `duplicate_cookie`: weak duplicate-ish cookies via `Set-Cookie`
 - `waf`: intentionally no WAF markers
 - `cpdos_scan`: missing cache/security headers; true CPDoS requires proxy/CDN test setup

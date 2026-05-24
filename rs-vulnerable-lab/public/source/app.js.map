@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "file": "app.min.js",
+  "sources": ["webpack://demo-corp/src/config.js", "webpack://demo-corp/src/admin.js"],
+  "sourcesContent": [
+    "export const API_TOKEN = 'ghp_fakeGitHubTokenForRiskSensorQA1234567890';\nexport const STRIPE_SECRET = '[redacted-stripe-key]';",
+    "const DEFAULT_ADMIN_PASSWORD = 'admin123';\nconst SQL = `SELECT * FROM users WHERE email = '${email}' AND password = '${password}'`;"
+  ],
+  "names": [],
+  "mappings": ""
+}

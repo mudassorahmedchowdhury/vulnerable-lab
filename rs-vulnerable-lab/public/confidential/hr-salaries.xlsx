@@ -1,0 +1,5 @@
+INTENTIONAL QA FILE - NOT REAL XLSX DATA
+Confidential Salary Export
+employee,email,salary,bank_account
+Alice Example,alice@demo-corp.test,120000,000111222333
+Bob Example,bob@demo-corp.test,98000,000444555666

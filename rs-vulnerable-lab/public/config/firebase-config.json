@@ -1,0 +1,9 @@
+{
+  "apiKey": "AIzaSyD-fake-firebase-api-key-for-scanner-QA",
+  "authDomain": "demo-corp-test.firebaseapp.com",
+  "databaseURL": "https://demo-corp-test.firebaseio.com",
+  "projectId": "demo-corp-test",
+  "storageBucket": "demo-corp-test.appspot.com",
+  "messagingSenderId": "123456789012",
+  "appId": "1:123456789012:web:fakefakefake"
+}
