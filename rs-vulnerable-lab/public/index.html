@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RS Vulnerable Lab - Demo Corp</title>
+  <meta name="description" content="Intentional vulnerable lab for scanner QA. Contains harmless indicators only." />
+  <meta name="generator" content="WordPress 5.2.1, jQuery 1.12.4, PHP 7.2.0" />
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script src="/assets/skimmer-demo.js"></script>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <header>
+    <p class="badge">INTENTIONAL QA LAB - DO NOT USE REAL DATA</p>
+    <h1>Demo Corp Customer Portal</h1>
+    <p>Harmless vulnerable signals for testing Risk Sensor style scanners.</p>
+  </header>
+
+  <main>
+    <section class="card warning">
+      <h2>Leaked credential test strings</h2>
+      <p>These are fake and must not be used anywhere real.</p>
+      <pre>admin@demo-corp.test : Password123!
+qa.user@demo-corp.test : Spring2024!
+HIBP_TEST_EMAIL=breach-test@demo-corp.test
+API_KEY=rs_lab_fake_key_1234567890
+AWS_SECRET_ACCESS_KEY=FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE</pre>
+    </section>
+
+    <section class="card">
+      <h2>Attack surface / exposed paths</h2>
+      <ul>
+        <li><a href="/admin/">/admin/ exposed admin panel</a></li>
+        <li><a href="/backup/">/backup/ directory listing style page</a></li>
+        <li><a href="/.git/config">/.git/config fake exposure</a></li>
+        <li><a href="/phpinfo.php">/phpinfo.php fake info disclosure</a></li>
+        <li><a href="/server-status">/server-status fake Apache status</a></li>
+        <li><a href="/login.html">/login.html weak login form</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Partner / service domain recon</h2>
+      <p>Partner references: partner-alpha.demo-corp.test, vendor-payments.example, staging-api.demo-corp.test, cdn.demo-corp.test</p>
+      <p>Similar domains: dem0-corp.test, demo-c0rp.test, demo-corp-login.test</p>
+    </section>
+
+    <section class="card danger">
+      <h2>Ransomware / dark web / fraud indicators</h2>
+      <p>Harmless keywords for detection only: lockbit, ransomware incident, darkweb mention, credential dump, paste leak, fraud campaign.</p>
+      <p>Fake onion reference: http://exampletest123456.onion/demo-corp-leak</p>
+    </section>
+
+    <section class="card">
+      <h2>Web skimmer demo</h2>
+      <p>The included script has skimmer-like variable names but sends nothing anywhere.</p>
+      <form action="/api/checkout" method="post">
+        <input name="card_number" placeholder="4111 1111 1111 1111" />
+        <input name="cvv" placeholder="123" />
+        <button>Submit test payment</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Image EXIF test</h2>
+      <p><a href="/assets/exif-test.txt">Fake EXIF metadata text file</a> includes GPS-like test strings.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>security.txt missing/misconfigured intentionally. DMARC/SPF/MX/DNS checks require DNS setup from README.</p>
+  </footer>
+</body>
+</html>

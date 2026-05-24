@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Powered-By", "value": "Express/4.17.1" },
+        { "key": "Server", "value": "Apache/2.4.49" },
+        { "key": "Set-Cookie", "value": "sessionid=lab-session; Path=/; SameSite=None" },
+        { "key": "X-RS-Lab", "value": "intentionally-vulnerable-test-site" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ]
+}

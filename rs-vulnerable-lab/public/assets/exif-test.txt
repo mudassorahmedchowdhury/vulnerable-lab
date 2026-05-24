@@ -1,0 +1,5 @@
+Fake EXIF metadata for scanner QA only
+GPSLatitude: 23.8103
+GPSLongitude: 90.4125
+CameraModel: VulnerableCam 1.0
+Author: qa-admin@demo-corp.test

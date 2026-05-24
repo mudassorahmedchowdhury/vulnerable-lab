@@ -1,0 +1,16 @@
+{
+  "name": "rs-vulnerable-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev",
+    "build": "echo 'Static lab ready'"
+  },
+  "dependencies": {
+    "@vercel/node": "latest"
+  },
+  "devDependencies": {
+    "vercel": "latest"
+  }
+}
